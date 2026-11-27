@@ -10,6 +10,12 @@ interface PortfolioItem {
 
 const portfolioItems: PortfolioItem[] = [
   {
+    title: "Je tiener toont je iets heftigs op de gsm. Wat zeg je dan? En vooral: wat niet?",
+    description: "Over hoe je als ouder best reageert wanneer je tiener iets verontrustends op de smartphone deelt, en waarom straffen averechts werkt.",
+    url: "https://www.mamabaas.be/tieners-huis/algemeen/je-tiener-toont-je-iets-heftigs-op-de-gsm-wat-zeg-je-dan-en-vooral-wat-niet",
+    category: "Artikel",
+  },
+  {
     title: "Podcast: Kids Unplugged",
     description: "In deze podcastreeks word ik geïnterviewd door de organisatie Kids Unplugged Belgium.",
     url: "https://www.kidsunplugged.be/podcast",
